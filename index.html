@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aspirasi Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+  <!-- Chart.js harus diload dulu -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Baru script kamu -->
+  <script src="script.js"></script>
+</body>
+</html>
+<script src="script.js"></script>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">✨ Aspirasi Mahasiswa</div>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="#">Tentang</a>
+      <a href="#">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+<section class="hero">
+  <h1>Suaramu, Perubahan Kita</h1>
+  <p>Sampaikan aspirasi, ide, dan inspirasimu kapan saja 🌙☀️</p>
+  
+  <div class="hero-buttons">
+    <button onclick="openForm()">✍️ Ajukan Aspirasi</button>
+    <button onclick="lihatAspirasi()">📖 Lihat Aspirasi</button>
+    <button onclick="lihatStatistik()">📊 Statistik Aspirasi</button>
+    <button onclick="hubungiAdmin()">☎️ Hubungi Admin</button>
+  </div>
+</section>
+
+<!-- Placeholder untuk konten interaktif -->
+<section id="dynamic-content"></section>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+</body>
+</html>
+
+<!-- Tombol -->
+<button id="lihatAspirasiBtn" class="btn">📊 Lihat Aspirasi</button>
+
+<!-- Modal Password -->
+<div id="passwordModal" class="modal">
+  <div class="modal-content">
+    <h2>🔑 Masukkan Password</h2>
+    <input type="password" id="passwordInput" placeholder="Ketik password...">
+    <div class="modal-actions">
+      <button id="submitPassword">Masuk</button>
+      <button id="cancelPassword">Batal</button>
+    </div>
+    <p class="note">(Hanya untuk admin/monitoring)</p>
+  </div>
+</div>
